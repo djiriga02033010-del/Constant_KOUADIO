@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carte Numérique - Constant Kouakou Kouakou</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#1b4332,#081c15,#2d6a4f);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.card{
+    width:100%;
+    max-width:420px;
+    background:#fff;
+    border-radius:28px;
+    overflow:hidden;
+    box-shadow:0 20px 50px rgba(0,0,0,0.3);
+}
+
+.top{
+    background:linear-gradient(135deg,#081c15,#1b4332,#2d6a4f);
+    color:white;
+    text-align:center;
+    padding:35px 25px 30px;
+}
+
+.avatar{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    border:5px solid #d4af37;
+    margin:auto;
+    overflow:hidden;
+    background:white;
+    box-shadow:0 10px 25px rgba(0,0,0,0.25);
+}
+
+.avatar img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.top h1{
+    margin-top:18px;
+    font-size:24px;
+    font-weight:700;
+    line-height:1.3;
+}
+
+.badge{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    margin-top:10px;
+    padding:10px 18px;
+    border-radius:50px;
+    background:#d4af37;
+    color:#081c15;
+    font-size:14px;
+    font-weight:600;
+}
+
+.subtitle{
+    margin-top:12px;
+    font-size:14px;
+    opacity:0.9;
+}
+
+.content{
+    padding:30px 22px;
+}
+
+.section-title{
+    font-size:15px;
+    font-weight:700;
+    color:#1b4332;
+    margin-bottom:15px;
+    text-transform:uppercase;
+    letter-spacing:1px;
+}
+
+.info-box{
+    background:#f8fafc;
+    border-radius:16px;
+    padding:16px;
+    margin-bottom:18px;
+    border-left:5px solid #d4af37;
+}
+
+.info-box h3{
+    color:#081c15;
+    margin-bottom:12px;
+    font-size:16px;
+}
+
+.contact{
+    display:flex;
+    align-items:center;
+    margin-bottom:12px;
+    font-size:14px;
+}
+
+.contact:last-child{
+    margin-bottom:0;
+}
+
+.contact i{
+    width:35px;
+    height:35px;
+    border-radius:50%;
+    background:#d4af37;
+    color:#081c15;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-right:12px;
+    font-size:14px;
+}
+
+.contact a{
+    text-decoration:none;
+    color:#374151;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.contact a:hover{
+    color:#1b4332;
+}
+
+.btn{
+    width:100%;
+    border:none;
+    padding:16px;
+    border-radius:14px;
+    background:linear-gradient(135deg,#1b4332,#2d6a4f);
+    color:white;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+    margin-top:10px;
+}
+
+.btn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+.qr{
+    margin-top:28px;
+    text-align:center;
+}
+
+.qr #qrcode{
+    background:white;
+    padding:10px;
+    border-radius:15px;
+    display:inline-block;
+    border:2px solid #d4af37;
+}
+
+.footer{
+    text-align:center;
+    font-size:13px;
+    color:#64748b;
+    margin-top:20px;
+}
+
+@media(max-width:480px){
+
+    .top h1{
+        font-size:20px;
+    }
+
+    .card{
+        border-radius:20px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="top">
+
+        <!-- Photo -->
+        <div class="avatar">
+            <img src="ICONE_Justice.jpg" alt="Constant Kouakou Kouakou">
+        </div>
+
+        <!-- Nom -->
+        <h1>CONSTANT KOUAKOU KOUAKOU</h1>
+
+        <!-- Badge -->
+        <div class="badge">
+            <i class="fas fa-user-shield"></i>
+            Admin • Aide-soignant • Homme d'affaires
+        </div>
+
+        <!-- Sous titre -->
+        <div class="subtitle">
+            CARTE DE VISITE NUMÉRIQUE
+        </div>
+
+    </div>
+
+    <div class="content">
+
+        <div class="section-title">
+            Contacts Professionnels
+        </div>
+
+        <!-- Ministère -->
+
+        <div class="info-box">
+
+            <h3>
+                <i class="fas fa-shield-alt"></i>
+                Ministère de la Défense
+            </h3>
+
+            <div class="contact">
+                <i class="fas fa-phone"></i>
+                <a href="tel:+2250101557948">
+                    +225 01 01 55 79 48
+                </a>
+            </div>
+
+            <div class="contact">
+                <i class="fas fa-phone"></i>
+                <a href="tel:+2250707236985">
+                    +225 07 07 23 69 85
+                </a>
+            </div>
+
+            <div class="contact">
+                <i class="fas fa-phone"></i>
+                <a href="tel:+2250505744474">
+                    +225 05 05 74 44 74
+                </a>
+            </div>
+
+            <div class="contact">
+                <i class="fas fa-envelope"></i>
+                <a href="mailto:lebosse558@gmail.com">
+                    lebosse558@gmail.com
+                </a>
+            </div>
+
+        </div>
+
+        <!-- Business -->
+
+        <div class="info-box">
+
+            <h3>
+                <i class="fas fa-briefcase"></i>
+                Homme d'Affaires
+            </h3>
+
+            <div class="contact">
+                <i class="fas fa-phone"></i>
+                <a href="tel:+2250777262793">
+                    +225 07 77 26 27 93
+                </a>
+            </div>
+
+            <div class="contact">
+                <i class="fas fa-phone"></i>
+                <a href="tel:+2252124318869">
+                    +225 21 24 31 88 69
+                </a>
+            </div>
+
+            <div class="contact">
+                <i class="fas fa-envelope"></i>
+                <a href="mailto:casierscertificats2026@gmail.com">
+                    casierscertificats2026@gmail.com
+                </a>
+            </div>
+
+        </div>
+
+        <!-- Bouton -->
+
+        <button class="btn" onclick="downloadVCF()">
+            <i class="fas fa-download"></i>
+            Enregistrer le Contact
+        </button>
+
+        <!-- QR Code -->
+
+        <div class="qr">
+
+            <div id="qrcode"></div>
+
+            <div class="footer">
+                Scannez pour accéder à cette carte
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- QR CODE -->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+<script>
+
+new QRCode(document.getElementById("qrcode"), {
+    text: window.location.href,
+    width: 120,
+    height: 120,
+    colorDark : "#1b4332",
+    colorLight : "#ffffff",
+    correctLevel : QRCode.CorrectLevel.H
+});
+
+function downloadVCF(){
+
+const vcf = `BEGIN:VCARD
+VERSION:3.0
+FN:CONSTANT KOUAKOU KOUAKOU
+N:KOUAKOU;CONSTANT KOUAKOU;;;
+TITLE:Admin - Aide-soignant et Homme d'affaires
+ORG:Ministère de la Défense
+
+TEL;TYPE=CELL:+2250101557948
+TEL;TYPE=CELL:+2250707236985
+TEL;TYPE=CELL:+2250505744474
+TEL;TYPE=CELL:+2250777262793
+TEL;TYPE=WORK:+2252124318869
+
+EMAIL:lebosse558@gmail.com
+EMAIL:casierscertificats2026@gmail.com
+
+NOTE:Ministère de la Défense / Homme d'Affaires
+ADR;TYPE=WORK:;;Côte d'Ivoire;;;;
+
+END:VCARD`;
+
+const blob = new Blob([vcf], {type: 'text/vcard'});
+const url = window.URL.createObjectURL(blob);
+
+const a = document.createElement('a');
+a.href = url;
+a.download = 'CONSTANT_KOUAKOU_KOUAKOU.vcf';
+
+document.body.appendChild(a);
+a.click();
+document.body.removeChild(a);
+
+window.URL.revokeObjectURL(url);
+
+showNotification("Contact enregistré avec succès !");
+}
+
+function showNotification(message){
+
+const notif = document.createElement("div");
+
+notif.innerHTML = message;
+
+notif.style.position = "fixed";
+notif.style.top = "20px";
+notif.style.right = "20px";
+notif.style.background = "#1b4332";
+notif.style.color = "white";
+notif.style.padding = "14px 22px";
+notif.style.borderRadius = "12px";
+notif.style.fontWeight = "600";
+notif.style.boxShadow = "0 10px 25px rgba(0,0,0,0.2)";
+notif.style.zIndex = "999";
+
+document.body.appendChild(notif);
+
+setTimeout(()=>{
+    notif.remove();
+},3000);
+
+}
+
+</script>
+
+</body>
+</html>
